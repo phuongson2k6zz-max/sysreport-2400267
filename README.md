@@ -6,3 +6,4 @@ Công cụ dòng lệnh Bash thu thập nhanh thông tin hệ thống, bộ nh�
 
 ```bash
 chmod +x sysreport.sh
+./sysreport.sh <output_file>
